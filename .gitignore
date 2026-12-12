@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# Compiled C++ / Python extensions & build artifacts
+build/
+dist/
+*.egg-info/
+*.pyd
+*.so
+*.dll
+*.exp
+*.lib
+*.obj
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local test images & extracted outputs
+*.png
+*.jpg
+*.jpeg
+extracted/
+
+# VS Code local config
+.vscode/
